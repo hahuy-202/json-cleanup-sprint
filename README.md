@@ -4,18 +4,13 @@
 [![rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/hahuy-202/json-cleanup-sprint/rank.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
 [![reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/hahuy-202/json-cleanup-sprint/reward.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
 
-Reads a JSON array of records from stdin, keeps the first record for each `id`, sorts the records by numeric `id` ascending, and writes the cleaned JSON array to stdout. Every other field is preserved unchanged.
+`main.ts` writes the entry program to `/output/entry.txt`. That program reads a JSON array of records from stdin, keeps the first record for each `id`, sorts the records by numeric `id` ascending, and writes the cleaned JSON array to stdout. Every other field is preserved unchanged.
 
 ## Run it
 
 ```sh
-echo '[{"id":2,"v":"b"},{"id":-1,"v":"a"},{"id":2,"v":"duplicate"}]' | node main.ts
-```
-
-Output:
-
-```json
-[{"id":-1,"v":"a"},{"id":2,"v":"b"}]
+node main.ts
+cat /output/entry.txt
 ```
 
 ---
